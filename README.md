@@ -1,4 +1,4 @@
-# 3D Desktop Pet: Loulou (لولو)
+# 3D Desktop Pet: Loulou
 
 A small 3D moss-sprite character that lives on your Windows desktop. She walks around the screen on her own and reacts when you click her. She can talk with you in Moroccan Darija, French or English, and she shows the progress of Claude Code tasks.
 
