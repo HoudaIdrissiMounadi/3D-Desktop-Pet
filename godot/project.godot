@@ -1,0 +1,41 @@
+; Moss Pet - Godot 4 desktop overlay
+config_version=5
+
+[application]
+
+config/name="Moss Pet"
+run/main_scene="res://main.tscn"
+run/max_fps=30
+run/low_processor_mode=false
+boot_splash/show_image=false
+boot_splash/bg_color=Color(0, 0, 0, 0)
+config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=300
+window/size/viewport_height=400
+window/size/resizable=false
+window/size/borderless=true
+window/size/always_on_top=true
+window/size/transparent=true
+window/size/no_focus=false
+window/per_pixel_transparency/allowed=true
+window/subwindows/embed_subwindows=false
+window/energy_saving/keep_screen_on=false
+window/vsync/vsync_mode=1
+
+[rendering]
+
+; Mobile renderer on Direct3D 12: the only path that gives real per-pixel window
+; transparency on Intel HD 620 (OpenGL/ANGLE windows come out blank or opaque).
+renderer/rendering_method="mobile"
+rendering_device/driver.windows="d3d12"
+viewport/transparent_background=true
+lights_and_shadows/directional_shadow/size=1024
+anti_aliasing/quality/msaa_3d=1
+textures/vram_compression/import_etc2_astc=false
+
+[audio]
+
+driver/enable_input=true

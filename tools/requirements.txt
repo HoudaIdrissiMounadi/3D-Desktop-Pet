@@ -1,0 +1,5 @@
+# Only for tools/backend_voice_test.py
+aiohttp>=3.9
+edge-tts>=7.0
+numpy
+soundfile

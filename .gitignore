@@ -1,0 +1,29 @@
+# Runtime data: chat history, settings, logs, usage database (created on first run)
+data/
+
+# Local tools you download yourself (see README)
+tools/whisper.cpp/
+runtime/
+
+# Godot
+godot/.godot/
+*.import.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Recordings / test output
+*.wav
+*.mp3
+frames*/
+*.csv
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,3 @@
+# Backend (backend/pet_server.py, backend/loulou.py)
+aiohttp>=3.9
+edge-tts>=7.0
