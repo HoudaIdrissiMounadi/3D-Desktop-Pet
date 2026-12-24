@@ -2,7 +2,7 @@
 
 A small 3D moss-sprite character that lives on your Windows desktop. She walks around the screen on her own and reacts when you click her. She can talk with you in Moroccan Darija, French or English, and she shows the progress of Claude Code tasks.
 
-![Loulou's behaviours: greeting, walking, curious, dance, happy](docs/behaviours.png)
+<p align="center"><img src="docs/loulou.png" alt="Loulou, the 3D moss-sprite desktop pet" width="260"></p>
 
 ## Features
 
@@ -43,7 +43,15 @@ A small 3D moss-sprite character that lives on your Windows desktop. She walks a
   - `Ctrl+Alt+S` stop speaking
 - **Offline fallback:** with no internet or no AI available, she answers with a few built-in lines.
 
-![Claude Code tasks shown by the pet](docs/claude_task_updates.png)
+## Screenshots
+
+**Her moves:** walking, curious, dancing, happy and talking.
+
+![Loulou walking, curious, dancing, happy and talking](docs/behaviours.png)
+
+**Claude Code tasks:** how she reacts to each task event.
+
+![Loulou reacting to Claude Code task events](docs/claude_task_updates.png)
 
 ## Requirements
 
